@@ -1,0 +1,6 @@
+{
+  "n_topics": 2255,
+  "topic_diversity": 0.35291324374376754,
+  "pairwise_diversity": 0.9653547927206094,
+  "cv_coherence": 0.3982288470704394
+}

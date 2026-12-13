@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use ClimateWeb or this code, please cite the paper below."
+title: "ClimateWeb: A Multimodal Graph Dataset of Authored and Received Climate Discourse on X"
+type: software
+license: MIT
+repository-code: "https://github.com/climateweb/ClimateWeb"
+url: "https://climateweb.github.io/"
+keywords:
+  - climate change communication
+  - knowledge graph
+  - social media
+  - polarization
+  - engagement prediction
+  - tabular foundation models
+authors: &authors
+  - given-names: Ching-Yun
+    family-names: Cheng
+    affiliation: "Data and Web Science Group, University of Mannheim"
+  - given-names: Chien-Yun
+    family-names: Lin
+    affiliation: "Data and Web Science Group, University of Mannheim"
+  - given-names: Anh-Nhat
+    family-names: Nguyen
+    affiliation: "Data and Web Science Group, University of Mannheim"
+  - given-names: Kexin
+    family-names: Zhang
+    affiliation: "Data and Web Science Group, University of Mannheim"
+  - given-names: Isaac
+    family-names: Bravo
+    affiliation: "Technical University of Munich"
+  - given-names: Margret
+    family-names: Keuper
+    affiliation: "Data and Web Science Group, University of Mannheim; Max Planck Institute for Informatics, Saarland Informatics Campus"
+  - given-names: Katharina
+    family-names: Prasse
+    affiliation: "Data and Web Science Group, University of Mannheim"
+    email: katharina.prasse@uni-mannheim.de
+preferred-citation:
+  type: conference-paper
+  title: "ClimateWeb: A Multimodal Graph Dataset of Authored and Received Climate Discourse on X"
+  authors: *authors
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "AAAI 2027"
+  year: 2027

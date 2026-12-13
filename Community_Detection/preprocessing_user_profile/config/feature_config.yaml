@@ -1,0 +1,31 @@
+features:
+  content:
+    emotion_top_k: 3
+    topic_top_k: 3
+    min_tweets_for_sentiment: 1
+    
+  visual:
+    image_labels:
+      - label_animals
+      - label_type
+      - label_setting
+      - label_consequences
+      - label_climateaction
+    
+  network:
+    edge_types:
+      - tweeted_mentions
+      - reply_mentions
+      - reply_to_tweet
+    directed: true
+    
+  engagement:
+    metrics:
+      - likes
+      - retweets
+      - replies
+      
+quality:
+  min_tweets: 5
+  min_connections: 1
+  completeness_threshold: 0.8

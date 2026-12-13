@@ -1,0 +1,14 @@
+neo4j:
+  uri: ${NEO4J_URI}
+  user: ${NEO4J_USER}
+  password: ${NEO4J_PASSWORD}
+  database: ${NEO4J_DATABASE}
+  encrypted: ${NEO4J_ENCRYPTED}
+
+gds:
+  graph_name: "user-mention-graph"
+  node_label: "User"
+  relationship_alias: "MENTIONS_USER"
+  relationship_type: "INTERACTS"
+  relationship_weight_property: "weight"
+  community_property: "communityId"

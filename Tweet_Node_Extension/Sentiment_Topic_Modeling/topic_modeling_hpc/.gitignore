@@ -1,0 +1,44 @@
+# Output directories
+output_*/
+output/
+
+# Logs
+logs/
+*.log
+
+# Saved models and embeddings
+*.npy
+*.pickle
+*.pkl
+*.safetensors
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# SLURM output
+slurm-*.out
+slurm-*.err
+

@@ -1,0 +1,21 @@
+import os
+
+try:
+  from dotenv import load_dotenv
+  load_dotenv()
+except Exception:
+  pass
+
+NEO4J_URI  = os.getenv("NEO4J_URI")
+NEO4J_USER = os.getenv("NEO4J_USER")
+NEO4J_PASS = os.getenv("NEO4J_PASS")
+NEO4J_DATABASE = os.getenv("NEO4J_DATABASE")
+USERS_PROACTIVE_FILE = os.getenv("USERS_PROACTIVE_FILE")
+TWEETS_PROACTIVE_FILE = os.getenv("TWEETS_PROACTIVE_FILE")
+TWEETS_OUTPUT_FILE = os.getenv("TWEETS_OUTPUT_FILE")
+COMM_ID_MAP_FILE = os.getenv("COMM_ID_MAP_FILE")
+COMM_TYPE_ID_MAP_FILE = os.getenv("COMM_TYPE_ID_MAP_FILE")
+TWEETS_WITH_COMM_TYPE_FILE = os.getenv("TWEETS_WITH_COMM_TYPE_FILE")
+OUTPUT_CLUSTER_1_FILE = os.getenv("OUTPUT_CLUSTER_1_FILE")
+OUTPUT_CLUSTER_2_FILE = os.getenv("OUTPUT_CLUSTER_2_FILE")
+OUTPUT_CLUSTER_3_FILE = os.getenv("OUTPUT_CLUSTER_3_FILE")

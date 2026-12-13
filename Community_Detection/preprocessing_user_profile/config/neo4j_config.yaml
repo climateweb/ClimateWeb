@@ -1,0 +1,16 @@
+neo4j:
+  uri: ${NEO4J_URI}
+  user: ${NEO4J_USER}
+  password: ${NEO4J_PASSWORD}
+  database: ${NEO4J_DATABASE}
+  max_connection_lifetime: 3600
+  connection_timeout: 30
+
+sampling:
+  test_size: 1000
+  validation_size: 50000
+  random_seed: 42
+  
+filters:
+  exclude_inactive: true
+  min_tweets: 5  # Minimum tweets for reliable profiles

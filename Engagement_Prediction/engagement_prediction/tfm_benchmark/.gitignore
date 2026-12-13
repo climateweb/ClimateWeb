@@ -1,0 +1,10 @@
+tfm_data/
+*.parquet
+env/
+miniconda3/
+hf_cache/
+*weights*/
+catboost_info/
+*.bin
+*.safetensors
+*.ckpt

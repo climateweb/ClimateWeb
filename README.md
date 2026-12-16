@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://climateweb.github.io/"><img alt="Project page" src="https://img.shields.io/badge/Project-climateweb.github.io-111111?style=flat-square"></a>
-  <img alt="Paper: coming" src="https://img.shields.io/badge/Paper-coming-lightgrey?style=flat-square">
+  <a href="https://arxiv.org/abs/2612.23115"><img alt="Paper: arXiv 2612.23115" src="https://img.shields.io/badge/arXiv-2612.23115-b31b1b?style=flat-square"></a>
   <img alt="Dataset: Hugging Face, coming" src="https://img.shields.io/badge/Dataset-Hugging%20Face%2C%20coming-lightgrey?style=flat-square">
   <a href="LICENSE"><img alt="Code license: MIT" src="https://img.shields.io/badge/Code-MIT-66c1a5?style=flat-square"></a>
   <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-89d4fd?style=flat-square">

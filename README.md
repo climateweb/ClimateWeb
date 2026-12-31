@@ -22,11 +22,13 @@
 </p>
 
 <p align="center">
-  Ching-Yun Cheng<sup>1*</sup> · Chien-Yun Lin<sup>1*</sup> · Anh-Nhat Nguyen<sup>1*</sup> · Kexin Zhang<sup>1*</sup> · Isaac Bravo<sup>2</sup> · Margret Keuper<sup>1,3</sup> · Katharina Prasse<sup>1†</sup><br>
+  Ching-Yun Cheng<sup>1*</sup> · Chien-Yun Lin<sup>1*</sup> · Anh-Nhat Nguyen<sup>1*</sup> · Kexin Zhang<sup>1*</sup><br>
+  <sub><b><sup>*</sup>Equal contribution</b></sub><br>
+  Isaac Bravo<sup>2</sup> · Margret Keuper<sup>1,3</sup> · Katharina Prasse<sup>1†</sup><br>
   <sup>1</sup>Data and Web Science Group, University of Mannheim ·
   <sup>2</sup>Technical University of Munich ·
   <sup>3</sup>Max Planck Institute for Informatics, Saarland Informatics Campus<br>
-  <sub><sup>*</sup>Equal contribution · <sup>†</sup>Corresponding author: katharina.prasse@uni-mannheim.de</sub>
+  <sub><sup>†</sup>Corresponding author: katharina.prasse@uni-mannheim.de</sub>
 </p>
 
 <p align="center">

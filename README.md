@@ -29,6 +29,14 @@
   <sub><sup>*</sup>Equal contribution · <sup>†</sup>Corresponding author: katharina.prasse@uni-mannheim.de</sub>
 </p>
 
+<p align="center">
+  <a href="https://www.uni-mannheim.de/dws/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/affiliations/logo-uni-mannheim-dark.svg"><img src="assets/affiliations/logo-uni-mannheim.svg" alt="University of Mannheim" height="46" align="middle"></picture></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.tum.de/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/affiliations/logo-tum-dark.svg"><img src="assets/affiliations/logo-tum.svg" alt="Technical University of Munich" height="30" align="middle"></picture></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.mpi-inf.mpg.de/home"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/affiliations/logo-mpi-inf-dark.svg"><img src="assets/affiliations/logo-mpi-inf.svg" alt="Max Planck Institute for Informatics" height="42" align="middle"></picture></a>
+</p>
+
 ---
 
 This repository holds the code behind **ClimateWeb**, a multimodal knowledge graph of image-bearing climate discourse on X from 2019 to 2022. It covers the enrichment pipeline that builds the graph and the two example analyses reported in the paper.
